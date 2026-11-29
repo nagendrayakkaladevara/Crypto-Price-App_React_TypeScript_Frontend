@@ -111,7 +111,7 @@ body {
 .market-header {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem 1.5rem;
   padding-bottom: 1.25rem;
@@ -120,17 +120,18 @@ body {
 
 .wordmark {
   margin: 0;
-  font-family: 'Story Script', 'Playwrite NZ Basic Guides', cursive;
-  font-size: clamp(2.75rem, 6vw, 3.75rem);
-  font-weight: 400;
-  letter-spacing: 0;
-  line-height: 1.15;
+  font-family: var(--font-sans);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  text-transform: none;
+  color: var(--text);
 }
 
-@media (max-width: 720px) {
+@media (min-width: 640px) {
   .wordmark {
-    font-size: 1.85rem;
-    line-height: 1.1;
+    font-size: 1.25rem;
   }
 }
 
