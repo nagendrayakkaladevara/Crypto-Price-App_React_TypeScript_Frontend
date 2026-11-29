@@ -1,18 +1,13 @@
-import './App.css'
 import Footer from './components/footer';
-import CryptoPrice from './components/landingPage';
+import MarketApp from './components/MarketApp';
 
 function App() {
-
-
   return (
-    <>
-      <div className="min-h-screen bg-gray-900 flex items-center justify-center">
-        <CryptoPrice />
-      </div>
+    <div className="app-layout">
+      <MarketApp />
       <Footer />
-    </>
-  )
+    </div>
+  );
 }
 
 export default App;
