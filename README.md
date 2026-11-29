@@ -1,50 +1,26 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Crypto Price Application
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The Crypto Price App is a web application built using `React` and `TypeScript`, designed to provide real-time cryptocurrency price updates and market trends. This responsive application offers an intuitive user interface and robust performance, ensuring a seamless experience for users tracking cryptocurrency data.
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Features
 
-- Configure the top-level `parserOptions` property like this:
+- **Real-Time Price Updates**: Fetches live cryptocurrency prices from reliable APIs to keep users informed of market changes.
+- **Interactive UI**: A clean and user-friendly interface with responsive design for accessibility on all devices.
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
 
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
-```
+## Technical Stack:
+
+- **Frontend Framework**: `React` for building the user interface.
+
+- **TypeScript**: Ensures type safety and reduces runtime errors.
+
+- **API Integration**: Real-time data fetching using popular cryptocurrency APIs (Coingecko API).
+
+- **Styling**: `Tailwind CSS` for sleek and modern design.
+
+This app serves as a perfect tool for cryptocurrency enthusiasts.
